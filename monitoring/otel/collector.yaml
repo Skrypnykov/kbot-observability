@@ -17,7 +17,7 @@ spec:
       batch: {}
     exporters:
       prometheusremotewrite:
-        endpoint: "http://kube-prometheus-stack-prometheus.monitoring.svc.cluster.local:9090/api/v1/write"
+        endpoint: "http://monitoring-kube-prometheus-prometheus.monitoring.svc.cluster.local:9090/api/v1/write"
         tls:
           insecure: true
       otlp/tempo:
