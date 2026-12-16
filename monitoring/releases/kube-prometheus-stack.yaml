@@ -29,7 +29,7 @@ spec:
           type: loki
           uid: loki
           access: proxy
-          url: http://loki.monitoring.svc.cluster.local:3100
+          url: http://monitoring-loki.monitoring.svc.cluster.local:3100
           jsonData:
             derivedFields:
               - datasourceUid: tempo
@@ -40,7 +40,7 @@ spec:
           type: tempo
           uid: tempo
           access: proxy
-          url: http://tempo.monitoring.svc.cluster.local:3200
+          url: http://monitoring-tempo.monitoring.svc.cluster.local:3200
           jsonData:
             tracesToLogsV2:
               datasourceUid: loki

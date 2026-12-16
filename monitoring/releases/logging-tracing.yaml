@@ -97,7 +97,7 @@ spec:
         [OUTPUT]
             Name loki
             Match kube.*
-            Host loki.monitoring.svc.cluster.local
+            Host monitoring-loki.monitoring.svc.cluster.local
             Port 3100
             Labels job=fluentbit, namespace=$kubernetes['namespace_name'], pod=$kubernetes['pod_name'], container=$kubernetes['container_name']
             Auto_Kubernetes_Labels on
