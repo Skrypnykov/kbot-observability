@@ -1,4 +1,6 @@
-# kbot-observability — Моніторинг kbot (OpenTelemetry + Flux CD)
+# kbot-observability — Моніторинг kbot
+### OpenTelemetry + Flux CD
+
 
 Цей репозиторій містить декларативну GitOps-конфігурацію (Flux CD) для розгортання повного стеку спостережуваності (Metrics, Logs, Traces) у кластері Kubernetes (GKE) для Telegram-бота [`kbot`](https://github.com).
 
